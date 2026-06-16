@@ -1,0 +1,275 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | ELPHAS CHERUTICH</title>
+    <meta
+      name="description"
+      content="A modern portfolio website showcasing projects, skills, and contact information."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body data-theme="dark">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#home">ELPHAS CHERUTICH</a>
+        <nav class="nav-links" id="primary-nav" aria-label="Primary navigation">
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+          <a href="#testimonials">Testimonials</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="header-actions">
+          <button class="button icon-button" id="theme-toggle" aria-label="Toggle theme">Toggle</button>
+          <button class="button icon-button nav-toggle" id="nav-toggle" aria-label="Open menu">Menu</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="container hero-content">
+          <div class="hero-copy">
+            <p class="eyebrow">Hi, I&apos;m</p>
+            <h1>ELPHAS CHERUTICH</h1>
+            <p class="hero-text">
+              I build polished digital experiences that help brands tell better stories online.
+              Responsive design, accessible interfaces, and meaningful interaction are my focus.
+            </p>
+            <div class="hero-actions">
+              <a href="#contact" class="button primary">Hire me</a>
+              <a href="#projects" class="button secondary">View work</a>
+            </div>
+            <div class="hero-badges">
+              <div class="hero-badge">
+                <p>5+</p>
+                <span>Years building UI</span>
+              </div>
+              <div class="hero-badge">
+                <p>300+</p>
+                <span>Products launched</span>
+              </div>
+              <div class="hero-badge">
+                <p>98%</p>
+                <span>Client satisfaction</span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="hero-card reveal">
+            <div class="hero-card-media">
+              <img src="hero-photo.png" alt="Workstation setup" />
+            </div>
+            <p class="hero-card-label">Featured project</p>
+            <h2>Nonprofit campaign platform</h2>
+            <p>
+              Designed a mobile-first community platform with custom donation flows, event pages,
+              and storytelling components.
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-number">01</span>
+            <h2>About me</h2>
+          </div>
+          <p class="section-description">
+            I&apos;m a front-end developer passionate about clean interfaces, fast performance, and
+            projects that make an impact. I enjoy collaborating with teams, translating ideas into
+            code, and delivering experiences people remember.
+          </p>
+          <div class="about-grid">
+            <article class="about-card">
+              <h3>What I do</h3>
+              <ul>
+                <li>Responsive websites</li>
+                <li>User-first interactions</li>
+                <li>Performance tuning</li>
+                <li>Accessible design</li>
+              </ul>
+            </article>
+            <article class="about-card">
+              <h3>Tools I use</h3>
+              <ul>
+                <li>HTML, CSS, JavaScript</li>
+                <li>React / Vue</li>
+                <li>Figma / Adobe XD</li>
+                <li>Git / GitHub</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section services-section reveal" id="services">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-number">02</span>
+            <h2>What I build</h2>
+          </div>
+          <div class="service-grid">
+            <article class="service-card reveal">
+              <span class="project-label">UI / UX</span>
+              <h3>Interface systems</h3>
+              <p>Create polished product interfaces, fast-loading dashboards, and conversion-first landing pages.</p>
+            </article>
+            <article class="service-card reveal">
+              <span class="project-label">Web apps</span>
+              <h3>Modern experiences</h3>
+              <p>Build feature-rich web applications with responsive layouts, clean interaction, and strong performance.</p>
+            </article>
+            <article class="service-card reveal">
+              <span class="project-label">Brand systems</span>
+              <h3>Design-driven growth</h3>
+              <p>Deliver consistent visual systems, motion, and digital branding that helps products feel premium.</p>
+            </article>
+          </div>
+          <div class="stats-grid">
+            <article class="stat-card reveal">
+              <p class="stat-value" data-target="48">0</p>
+              <p>Projects completed</p>
+            </article>
+            <article class="stat-card reveal">
+              <p class="stat-value" data-target="16">0</p>
+              <p>Happy clients</p>
+            </article>
+            <article class="stat-card reveal">
+              <p class="stat-value" data-target="98" data-suffix="%">0</p>
+              <p>Client retention</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-number">03</span>
+            <h2>Projects</h2>
+          </div>
+          <div class="project-grid">
+            <article class="project-card">
+              <span class="project-label">Web App</span>
+              <h3>Community events portal</h3>
+              <p>
+                A responsive event discovery experience with filtering, schedule cards, and mobile-first
+                design for local communities.
+              </p>
+              <a class="text-link" href="#contact">View details -></a>
+            </article>
+            <article class="project-card">
+              <span class="project-label">Marketing site</span>
+              <h3>Donation campaign landing page</h3>
+              <p>
+                A polished nonprofit landing page with storytelling sections, impact numbers, and clear
+                conversion actions.
+              </p>
+              <a class="text-link" href="#contact">View details -></a>
+            </article>
+            <article class="project-card">
+              <span class="project-label">Portfolio</span>
+              <h3>Designer showcase</h3>
+              <p>
+                A lightweight portfolio site with clean typography, smooth layout, and a gallery-style
+                presentation.
+              </p>
+              <a class="text-link" href="#contact">View details -></a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="container reveal">
+          <div class="section-heading">
+            <span class="section-number">04</span>
+            <h2>Skills</h2>
+          </div>
+          <div class="skills-grid">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>React</span>
+            <span>Responsive design</span>
+            <span>Accessibility</span>
+            <span>Performance</span>
+            <span>Git</span>
+          </div>
+          <div class="progress-group">
+            <div class="progress-item reveal">
+              <div class="progress-label"><span>JavaScript</span><span>92%</span></div>
+              <div class="progress-bar"><div class="progress-fill" style="width: 92%;"></div></div>
+            </div>
+            <div class="progress-item reveal">
+              <div class="progress-label"><span>CSS / UI</span><span>95%</span></div>
+              <div class="progress-bar"><div class="progress-fill" style="width: 95%;"></div></div>
+            </div>
+            <div class="progress-item reveal">
+              <div class="progress-label"><span>Performance</span><span>88%</span></div>
+              <div class="progress-bar"><div class="progress-fill" style="width: 88%;"></div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section testimonials-section reveal" id="testimonials">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-number">05</span>
+            <h2>Testimonials</h2>
+          </div>
+          <div class="testimonial-grid">
+            <article class="testimonial-card reveal">
+              <p>“Elphas turned our rough ideas into a beautiful product with crisp interactions and a polished brand experience.”</p>
+              <cite><span>Maria S.</span> — Product Lead</cite>
+            </article>
+            <article class="testimonial-card reveal">
+              <p>“The final site was fast, accessible, and felt designed for our audience. The launch went smoothly and the team loved it.”</p>
+              <cite><span>Jordan K.</span> — Startup Founder</cite>
+            </article>
+            <article class="testimonial-card reveal">
+              <p>“He brought clarity to the project, improved our onboarding flow, and delivered everything ahead of schedule.”</p>
+              <cite><span>Sam T.</span> — Operations Manager</cite>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section reveal" id="contact">
+        <div class="container contact-card">
+          <div>
+            <div class="section-heading">
+              <span class="section-number">06</span>
+              <h2>Contact</h2>
+            </div>
+            <p>
+              Ready to bring your next project to life? Send a message and let&apos;s talk about your goals,
+              timeline, and how we can build something great together.
+            </p>
+            <div class="contact-details">
+              <p class="contact-info">Email: <a href="mailto:hello@yourdomain.com">hello@yourdomain.com</a></p>
+              <p class="contact-info">I&apos;m available for full product launches, design refreshes, and interactive prototypes.</p>
+            </div>
+          </div>
+          <div class="contact-actions">
+            <a class="button primary" href="mailto:hello@yourdomain.com">Email me</a>
+            <a class="button secondary" href="#home">Back to top</a>
+          </d iv>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Built with HTML, CSS, and JavaScript.</p>
+      </div>
+    </footer>
+  </body>
+</html>
